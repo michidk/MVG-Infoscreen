@@ -1,13 +1,23 @@
-# MVG Departures Infoscreen
+<h1 align="center">MVG Departures Infoscreen</h1>
 
-[![MIT License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+<p align="center">
+  Live departures of the MVG (Münchner Verkehrsgesellschaft) in Munich for one or more stations, meant for digital signage.
+</p>
 
-This is a simple web app displaying the live departures of the MVG (Münchner Verkehrsgesellschaft) in Munich (Germany) for one or more stations, meant for digital signage.
+<p align="center">
+  <a href="https://mvg-infoscreen.vercel.app/">Open infoscreen</a> ·
+  <a href="#how-to-use">Usage</a> ·
+  <a href="#development">Development</a>
+</p>
 
-<p align="center"><a href="https://mvg-infoscreen.vercel.app/">Open infoscreen</a> · <a href="#how-to-use">Usage</a> · <a href="#development">Development</a></p>
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
+</p>
 
-Currently, running on the infoscreen in the office of [STABL Energy GmbH](https://stabl.com/) powered by [piSignage](https://pisignage.com/):
-<p align="center"><img src=".github/images/monitor.jpg" width="720" alt="MVG Infoscreen running on a display in our office"></p>
+<p align="center">
+  <img src=".github/images/monitor.jpg" width="720" alt="MVG Infoscreen running on a display in our office"><br>
+  <sub>Running on the infoscreen in the office of <a href="https://stabl.com/">STABL Energy GmbH</a>, powered by <a href="https://pisignage.com/">piSignage</a>.</sub>
+</p>
 
 It is built with [Next.js](https://nextjs.org/), [Tailwind CSS](https://tailwindcss.com/) and [shadcn/ui](https://shadcn.com/).
 
